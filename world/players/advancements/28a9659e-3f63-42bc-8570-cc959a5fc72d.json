@@ -1,0 +1,17 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-29 00:15:46 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:old_growth_birch_forest": "2026-01-29 00:16:39 +0900",
+      "minecraft:sparse_jungle": "2026-01-29 00:16:37 +0900",
+      "minecraft:plains": "2026-01-29 00:15:47 +0900"
+    },
+    "done": false
+  },
+  "DataVersion": 4671
+}
